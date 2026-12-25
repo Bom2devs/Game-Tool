@@ -3,9 +3,12 @@ Hướng dẫn vd này:
 
 ImageLabel.Image = Icon("Fish")
 
+Trong script của bạn vd như thế này:
+
+local Icon = loadstring(game:HttpGet("https://raw.githubusercontent.com/Bom2devs/Game-Tool/refs/heads/main/Icon-Sytem-Roblox"))()
+ImageLabel.Image = Icon("Setting")
+
 ]]
-
-
 local icons = {
 Setting = 84921518708239,
 Setting2 = 136999654341373,
