@@ -1,7 +1,7 @@
 -- Script do AI làm
 
 
-local iconLibraryUrl = "https://raw.githubusercontent.com/Bom2devs/Game-Tool/refs/heads/main/Icon-Sytem-Roblox"
+local iconLibraryUrl = "https://raw.githubusercontent.com/Bom2devs/Game-Tool/refs/heads/main/Icon-Sytem-UI-Roblox"
 local iconSource = game:HttpGet(iconLibraryUrl)
 local Icon = loadstring(iconSource)()
 local iconList = {}
