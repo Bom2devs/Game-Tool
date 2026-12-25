@@ -1,3 +1,11 @@
+--[[
+Hướng dẫn vd này:
+
+ImageLabel.Image = Icon("Fish")
+
+]]
+
+
 local icons = {
 Setting = 84921518708239,
 Setting2 = 136999654341373,
