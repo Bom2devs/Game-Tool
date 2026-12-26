@@ -11,6 +11,8 @@ ImageLabel.Image = Icon("Setting")
 đây là script xem trước, có thể nhấn vào các icon để copy id:
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Bom2devs/Game-Tool/refs/heads/main/Ex-UI"))()
+
+
 ]]
 local icons = {
 Setting = 84921518708239,
