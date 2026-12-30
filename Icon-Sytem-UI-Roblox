@@ -5,9 +5,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Bom2devs/Game-Tool/re
 
 ]]
 local icons = {
-Setting = 84921518708239,
-Setting2 = 136999654341373,
-Setting3 = 71451696100958,
+Setting = 136999654341373,
+Setting2 = 71451696100958,
 Search = 83537131694632,
 Search2 = 91035394259850,
 Home = 94837245276235,
